@@ -11,6 +11,9 @@
 #include "FreeRTOS.h"
 #include "task.h"
 #include "main.h"
+#include <stdio.h>
+#include "usart.h"
+#include <string.h>
 
 void vLED_GREENTask(void *pvParameters);
 
