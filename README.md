@@ -10,7 +10,7 @@ Vanguard 战队考核任务 **Task1** 的工程：在 STM32F103C8T6 上用 STM32
 
 | 项目 | 内容 |
 | --- | --- |
-| 仓库地址 | https://github.com/FrzN2008/Vanguard_Task |
+| 仓库地址 | https://github.com/Kelryon/Vanguard_Task |
 | 默认分支 | `main`（本任务不另开分支，`task1` 工程位于 `Task1/` 目录） |
 | 提交入口 | 将本仓库链接粘贴到「任务提交处」文档 |
 | README 要求 | 按任务提交要求，使用树状文件结构说明工程存放格式（见下方「目录结构」） |
@@ -147,7 +147,7 @@ Vanguard_Task/                     # 仓库根（README 与 .gitignore 在这一
 ### 获取代码
 
 ```bash
-git clone https://github.com/FrzN2008/Vanguard_Task.git
+git clone https://github.com/Kelryon/Vanguard_Task.git
 cd Vanguard_Task
 ```
 
